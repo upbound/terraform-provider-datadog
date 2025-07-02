@@ -13,7 +13,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/resource/schema/booldefault"
 	"github.com/hashicorp/terraform-plugin-framework/types"
 
-	"github.com/terraform-providers/terraform-provider-datadog/datadog/internal/utils"
+	"github.com/DataDog/terraform-provider-datadog/v3/datadog/internal/utils"
 )
 
 var (
@@ -94,7 +94,8 @@ func (r *serviceAccountResource) Read(ctx context.Context, request resource.Read
 	userResponse, httpResp, err := r.Api.GetUser(r.Auth, state.ID.ValueString())
 	if err != nil {
 		if httpResp != nil && httpResp.StatusCode == 404 {
-			state.ID = types.String{}
+			response.State.RemoveResource(ctx)
+			// state.ID = types.String{}
 			return
 		}
 		response.Diagnostics.Append(utils.FrameworkErrorDiag(err, "error getting user"))

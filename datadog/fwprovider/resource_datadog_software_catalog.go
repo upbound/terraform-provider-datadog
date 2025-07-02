@@ -9,9 +9,9 @@ import (
 
 	"github.com/DataDog/datadog-api-client-go/v2/api/datadog"
 
-	"github.com/terraform-providers/terraform-provider-datadog/datadog/internal/customtypes"
-	"github.com/terraform-providers/terraform-provider-datadog/datadog/internal/utils"
-	"github.com/terraform-providers/terraform-provider-datadog/datadog/internal/validators"
+	"github.com/DataDog/terraform-provider-datadog/v3/datadog/internal/customtypes"
+	"github.com/DataDog/terraform-provider-datadog/v3/datadog/internal/utils"
+	"github.com/DataDog/terraform-provider-datadog/v3/datadog/internal/validators"
 
 	"github.com/hashicorp/terraform-plugin-framework/path"
 	frameworkPath "github.com/hashicorp/terraform-plugin-framework/path"

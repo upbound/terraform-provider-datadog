@@ -15,8 +15,8 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/types"
 
 	"github.com/hashicorp/terraform-plugin-framework-validators/listvalidator"
-	"github.com/terraform-providers/terraform-provider-datadog/datadog/internal/utils"
-	"github.com/terraform-providers/terraform-provider-datadog/datadog/internal/validators"
+	"github.com/DataDog/terraform-provider-datadog/v3/datadog/internal/utils"
+	"github.com/DataDog/terraform-provider-datadog/v3/datadog/internal/validators"
 )
 
 var _ resource.Resource = &complianceCustomFrameworkResource{}

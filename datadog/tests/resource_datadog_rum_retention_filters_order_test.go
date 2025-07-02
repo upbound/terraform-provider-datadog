@@ -11,7 +11,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-testing/helper/resource"
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
 
-	"github.com/terraform-providers/terraform-provider-datadog/datadog/fwprovider"
+	"github.com/DataDog/terraform-provider-datadog/v3/datadog/fwprovider"
 )
 
 const RumRetentionFiltersOrderResourceTestAppId = "fdb76419-eff5-4344-867a-4b72bad613cb"

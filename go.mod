@@ -1,4 +1,4 @@
-module github.com/terraform-providers/terraform-provider-datadog
+module github.com/DataDog/terraform-provider-datadog/v3
 
 require (
 	github.com/DataDog/datadog-api-client-go/v2 v2.41.1-0.20250625122828-7d842183d973
